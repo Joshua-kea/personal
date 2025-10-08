@@ -10,6 +10,28 @@
 <header>
     <h1>Furniture ideas</h1>
 </header>
+<nav class="sidebar">
+    <button class="menu-toggle">☰</button>
+    <ul>
+        <li><a href="#couches">Couches</a></li>
+        <li><a href="#coffee-tables">Coffee tables</a></li>
+        <li><a href="#chairs">Chairs</a></li>
+        <li><a href="#tv">TV</a></li>
+        <li><a href="#tv-table">TV table</a></li>
+        <li><a href="#bookshelves">Bookshelves</a></li>
+        <li><a href="#storage">Storage</a></li>
+        <li><a href="#lamps">Lamps</a></li>
+        <li><a href="#rugs">Rugs</a></li>
+        <li><a href="#mirrors">Mirrors</a></li>
+        <li><a href="#hooks">Hooks etc</a></li>
+        <li><a href="#decor">Decor</a></li>
+        <li><a href="#curtains">Curtains</a></li>
+        <li><a href="#storage-solutions">Storage solutions</a></li>
+        <li><a href="#extras">Small extra things</a></li>
+        <li><a href="#dishwashers">Dishwashers</a></li>
+        <li><a href="#plants">Plants</a></li>
+    </ul>
+</nav>
 
 <main>
     <section>
@@ -43,7 +65,7 @@
 
         </ul>
     </section>
-    <section>
+    <section id="couches">
         <h2>Couches</h2>
         <div class="grid">
 
@@ -123,7 +145,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="coffee-tables">
         <h2>Coffee table</h2>
         <div class="grid">
             <div class="item">
@@ -177,7 +199,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="chairs">
         <h2>Chairs</h2>
         <div class="grid">
             <div class="item">
@@ -261,7 +283,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="tv">
         <h2>TV</h2>
         <div class="grid">
             <div class="item">
@@ -291,7 +313,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="tv-table">
         <h2>TV table</h2>
         <div class="grid">
             <div class="item">
@@ -357,7 +379,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="bookshelves">
         <h2>Bookshelves</h2>
         <div class="grid">
             <div class="item">
@@ -381,7 +403,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="storage">
         <h2>Storage</h2>
         <div class="grid">
             <div class="item">
@@ -478,7 +500,7 @@
     </section>
 
 
-    <section>
+    <section id="lamps">
         <h2>Lamps</h2>
         <div class="grid">
             <div class="item">
@@ -580,7 +602,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="rugs">
         <h2>Rugs</h2>
         <div class="grid">
             <div class="item">
@@ -760,7 +782,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="mirrors">
         <h2>Mirrors</h2>
         <div class="grid">
             <div class="item">
@@ -832,7 +854,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="hooks">
         <h2>Hooks etc</h2>
         <div class="grid">
             <div class="item">
@@ -868,7 +890,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="decor">
         <h2>Decor</h2>
         <div class="grid">
             <div class="item">
@@ -928,7 +950,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="curtains">
         <h2>Curtains</h2>
         <div class="grid">
             <div class="item">
@@ -988,7 +1010,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="storage-solutions">
         <h2>Storage solutions</h2>
         <div class="grid">
             <div class="item">
@@ -1216,7 +1238,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="extras">
         <h2>Small extra things</h2>
         <div class="grid">
             <div class="item">
@@ -1450,7 +1472,7 @@
         </div>
     </section>
 
-    <section>
+    <section id="dishwashers">
         <h2>Dishwashers</h2>
         <div class="grid">
             <div class="item">
@@ -1461,7 +1483,8 @@
             </div>
         </div>
     </section>
-    <section>
+
+    <section id="plants">
         <h2>Plants</h2>
         <div class="grid">
             <div class="item">
@@ -1566,26 +1589,47 @@
 </main>
 <script>
     document.addEventListener('DOMContentLoaded', () => {
-        // Hent allerede likede items fra localStorage
+        // SIDEBAR TOGGLE
+        const toggle = document.querySelector('.menu-toggle');
+        const sidebar = document.querySelector('.sidebar');
+
+        if (toggle && sidebar) {
+            toggle.addEventListener('click', (e) => {
+                e.stopPropagation(); // stop bubbling, så det ikke bliver fanget andre steder
+                sidebar.classList.toggle('active');
+                document.body.style.overflow = sidebar.classList.contains('active') ? 'hidden' : '';
+            });
+
+            // Luk menu på mobil når der klikkes et link
+            sidebar.querySelectorAll('a').forEach(a => {
+                a.addEventListener('click', () => {
+                    sidebar.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            });
+
+            // Luk menu hvis man klikker udenfor sidebar
+            document.addEventListener('click', (e) => {
+                if (sidebar.classList.contains('active') && !sidebar.contains(e.target) && !toggle.contains(e.target)) {
+                    sidebar.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            });
+        }
+
+        // LIKE-KNAP LOGIK
         let likedItems = JSON.parse(localStorage.getItem('likedItems') || '[]');
 
-        // Find alle .item-elementer og tilføj knap automatisk
         document.querySelectorAll('.item').forEach((item, index) => {
-            // Hvis der ikke allerede er data-id, tilføj automatisk et
-            if (!item.dataset.id) {
-                item.dataset.id = index.toString();
-            }
-
+            if (!item.dataset.id) item.dataset.id = index.toString();
             const itemId = item.dataset.id;
 
-            // Opret like-knap
             const likeBtn = document.createElement('button');
             likeBtn.classList.add('like-btn');
             likeBtn.textContent = likedItems.includes(itemId) ? '❤️' : '♡';
             if (likedItems.includes(itemId)) likeBtn.classList.add('liked');
             item.appendChild(likeBtn);
 
-            // Klik-event
             likeBtn.addEventListener('click', () => {
                 likeBtn.classList.toggle('liked');
                 if (likeBtn.classList.contains('liked')) {
@@ -1600,5 +1644,6 @@
         });
     });
 </script>
+
 </body>
 </html>
