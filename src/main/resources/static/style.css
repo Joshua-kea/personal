@@ -1,0 +1,129 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+header, footer {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 50px;
+    justify-items: center;
+    align-items: start;
+    margin-top: 20px;
+}
+
+/* Hver “boks” omkring billedet */
+.item {
+    display: grid;
+    place-items: center; /* centrer både horisontalt og vertikalt */
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 280px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+/* Billederne */
+.item img {
+    display: block;           /* fjerner inline spacing */
+    margin: 0 auto;           /* centrerer horisontalt */
+    width: auto;              /* brug naturlig bredde */
+    max-width: 100%;          /* men ikke bredere end container */
+    height: 220px;            /* behold fast højde */
+    object-fit: contain;      /* hele billedet vises */
+    border-radius: 12px;
+    background-color: #fff;   /* eller #fcfcfc, hvis du vil have lys baggrund */
+    padding: 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.item img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    margin-top: 60px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.like-btn {
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    cursor: pointer;
+    color: #999;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.like-btn:hover {
+    transform: scale(1.2);
+    color: #e74c3c;
+}
+
+.like-btn.liked {
+    color: #e74c3c;
+}
+section ul {
+    list-style: none;  /* fjerner de normale bullets */
+    padding: 0;
+    margin: 15px 0;
+}
+
+section ul li {
+    margin-bottom: 10px; /* lidt luft mellem hvert link */
+}
+section ul li a {
+    text-decoration: underline;  /* gør det tydeligt, at det er links */
+    color: darkcyan;              /* en farve der skiller sig lidt ud */
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+h1 { font-size: 2.5rem; font-weight: 700; }
+h2 { font-size: 1.6rem; font-weight: 600; color: #444; }
+p { line-height: 1.6; color: #555; }
+header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+header h1::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: darkcyan;
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+
