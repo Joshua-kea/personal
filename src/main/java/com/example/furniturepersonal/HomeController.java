@@ -8,6 +8,6 @@ public class HomeController {
 
     @GetMapping("/")
     public String index() {
-        return "index"; // leder efter templates/index.html
+        return "index_sorted";
     }
 }
