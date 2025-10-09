@@ -13,6 +13,7 @@
 <nav class="sidebar">
     <button class="menu-toggle">☰</button>
     <ul>
+        <li><a href="#introduction">Introduction</a></li>
         <li><a href="#bookshelves">Bookshelves</a></li>
         <li><a href="#chairs">Chairs</a></li>
         <li><a href="#coffee-tables">Coffee tables</a></li>
@@ -34,7 +35,7 @@
 </nav>
 
 <main>
-    <section>
+    <section id="introduction">
         <h2>Introduction</h2>
         <p>Some info:</p>
         <p>This is a quickly made website, so it is not perfect.
@@ -43,29 +44,27 @@
         <p>Here are the websites/stores I have looked at, that you can also have a look at.</p>
         <p>These are all stores that have physical stores in the Copenhagen area.</p>
         <ul>
+            <li><a href="https://bahne.dk/" target="_blank">Bahne</a></li>
+            <li><a href="https://www.bolia.com/da-dk/" target="_blank">Bolia</a></li>
+            <li><a href="https://www.dba.dk/" target="_blank">DBA</a></li>
+            <li><a href="https://www.elgiganten.dk/" target="_blank">Elgiganten</a></li>
+            <li><a href="https://fermliving.dk/" target="_blank">Ferm Living</a></li>
+            <li><a href="https://www2.hm.com/da_dk/home.html" target="_blank">H&M Home</a></li>
+            <li><a href="https://www.harald-nyborg.dk/?srsltid=AfmBOoqLFNqujUkjKROqp-xUxu3DX3DNn9Vts0-x5iFywk9LhS3WEWb7" target="_blank">Harald Nyborg</a></li>
+            <li><a href="https://www.ilva.dk" target="_blank">ILVA</a></li>
             <li><a href="https://www.ikea.com/dk/da/" target="_blank">IKEA</a></li>
             <li><a href="https://www.jysk.dk" target="_blank">JYSK</a></li>
-            <li><a href="https://www.ilva.dk" target="_blank">ILVA</a></li>
-            <li><a href="https://bahne.dk/" target="_blank">Bahne</a></li>
-            <li><a href="https://sostrenegrene.com/da?srsltid=AfmBOoqQ4ALYB_F8C5ltahhnsK0FQB8n2OqQ7wfTGDl037iYLyiumJII"
-                   target="_blank">Søstrene Grene</a></li>
-            <li><a href="https://www.silvan.dk/" target="_blank">Silvan</a></li>
-            <li><a href="https://www2.hm.com/da_dk/home.html" target="_blank">H&M Home</a></li>
-            <li><a href="https://fermliving.dk/" target="_blank">Ferm Living</a></li>
-            <li><a href="https://sofacompany.com/da-dk/" target="_blank">SofaCompany</a></li>
-            <li><a href="https://moebelkompagniet.dk/" target="_blank">Møbelkompagniet</a></li>
             <li><a href="https://www.kop-kande.dk/" target="_blank">Kop & Kande</a></li>
-            <li><a href="https://www.elgiganten.dk/" target="_blank">Elgiganten</a></li>
-            <li><a href="https://www.skousen.dk/" target="_blank">Skousen</a></li>
-            <li><a href="https://www.zarahome.com/dk/" target="_blank">Zara Home</a></li>
-            <li><a href="https://www.bolia.com/da-dk/" target="_blank">Bolia</a></li>
-            <li><a href="https://www.no78.dk/" target="_blank">No78</a></li>
+            <li><a href="https://moebelkompagniet.dk/" target="_blank">Møbelkompagniet</a></li>
             <li><a href="https://mobler.dk" target="_blank">Møblér</a></li>
-            <li><a href="https://www.harald-nyborg.dk/?srsltid=AfmBOoqLFNqujUkjKROqp-xUxu3DX3DNn9Vts0-x5iFywk9LhS3WEWb7"
-                   target="_blank">Harald Nyborg</a></li>
-            <li><a href="https://www.dba.dk/" target="_blank">DBA</a></li>
-
+            <li><a href="https://www.no78.dk/" target="_blank">No78</a></li>
+            <li><a href="https://sofacompany.com/da-dk/" target="_blank">SofaCompany</a></li>
+            <li><a href="https://www.silvan.dk/" target="_blank">Silvan</a></li>
+            <li><a href="https://www.skousen.dk/" target="_blank">Skousen</a></li>
+            <li><a href="https://sostrenegrene.com/da?srsltid=AfmBOoqQ4ALYB_F8C5ltahhnsK0FQB8n2OqQ7wfTGDl037iYLyiumJII" target="_blank">Søstrene Grene</a></li>
+            <li><a href="https://www.zarahome.com/dk/" target="_blank">Zara Home (No physical store)</a></li>
         </ul>
+
     </section>
     <section id="bookshelves">
         <h2>Bookshelves</h2>
@@ -77,18 +76,32 @@
                 <p>Billy from IKEA</p>
             </div>
             <div class="item">
-                <a href="https://www.ikea.com/dk/da/p/kallax-reol-med-understel-morkegron-sort-s99563581/"
-                   target="_blank">
-                    <img th:src="@{/images/kallax.avif}" alt="bookshelf">
-                </a>
-                <p>Kallax from IKEA</p>
-            </div>
-            <div class="item">
                 <a href="https://jysk.dk/opbevaring/reoler-og-rumdelere/reol-trappedal-5-hylder-varm-eg/sort"
                    target="_blank">
                     <img th:src="@{/images/trappedal.jpeg}" alt="bookshelf">
                 </a>
                 <p>Trappedal from IKEA</p>
+            </div>
+            <div class="item">
+                <a href="https://www.ikea.com/dk/da/p/kallax-reol-hvid-70301537/"
+                   target="_blank">
+                    <img th:src="@{/images/kallax2.avif}" alt="bookshelf">
+                </a>
+                <p>Kallax from IKEA</p>
+            </div>
+            <div class="item">
+                <a href="https://www.ikea.com/dk/da/p/kallax-reol-med-understel-hvid-hvid-s09442720/"
+                   target="_blank">
+                    <img th:src="@{/images/kallax3.avif}" alt="bookshelf">
+                </a>
+                <p>Kallax from IKEA</p>
+            </div>
+            <div class="item">
+                <a href="https://jysk.dk/opbevaring/reoler-og-rumdelere/rumdeler-gadehuse-10-hylder-egefarve"
+                   target="_blank">
+                    <img th:src="@{/images/gadehuse.jpeg}" alt="bookshelf">
+                </a>
+                <p>Gadehuse from JYSK</p>
             </div>
         </div>
     </section>
@@ -1338,6 +1351,48 @@
                 </a>
                 <p>Storage from Zara Home</p>
             </div>
+            <div class="item">
+                <a href="https://www.ikea.com/dk/da/p/hemnes-opbevaringskom-lager-skuffer-gragron-lysebrun-med-bejdse-s19602341/"
+                   target="_blank">
+                    <img th:src="@{/images/hemnes.avif}" alt="storage">
+                </a>
+                <p>Hemnes from IKEA</p>
+            </div>
+            <div class="item">
+                <a href="https://www.ikea.com/dk/da/p/skruvby-opbevaringskombination-sortbla-s69525604/"
+                   target="_blank">
+                    <img th:src="@{/images/skruvbyikea.avif}" alt="storage">
+                </a>
+                <p>Skruvby from IKEA</p>
+            </div>
+            <div class="item">
+                <a href="https://www.ikea.com/dk/da/p/havsta-opbevaringslosning-med-vitrinelager-grabeige-s69534892/"
+                   target="_blank">
+                    <img th:src="@{/images/havsta.avif}" alt="storage">
+                </a>
+                <p>Havsta from IKEA</p>
+            </div>
+            <div class="item">
+                <a href="https://www.ikea.com/dk/da/p/hemnes-opbevaringskom-lager-skuffer-gragron-lysebrun-med-bejdse-s39591068/"
+                   target="_blank">
+                    <img th:src="@{/images/hemnes2.avif}" alt="storage">
+                </a>
+                <p>Hemnes from IKEA</p>
+            </div>
+            <div class="item">
+                <a href="https://www.ikea.com/dk/da/p/skruvby-opbevaringskombination-sortbla-s89561337/"
+                   target="_blank">
+                    <img th:src="@{/images/skruvbyikea2.avif}" alt="storage">
+                </a>
+                <p>Skruvby from IKEA</p>
+            </div>
+            <div class="item">
+                <a href="https://www.ikea.com/dk/da/p/hemnes-vitrineskab-med-3-skuffer-gragron-lysebrun-med-bejdse-00596161/"
+                   target="_blank">
+                    <img th:src="@{/images/hemnes3.avif}" alt="storage">
+                </a>
+                <p>Hemnes from IKEA</p>
+            </div>
         </div>
     </section>
     <section id="storage-solutions">
@@ -1682,6 +1737,13 @@
                     <img th:src="@{/images/tvtablezara.webp}" alt="tv-table">
                 </a>
                 <p>Tv table from Zara Home</p>
+            </div>
+            <div class="item">
+                <a href="https://www.ikea.com/dk/da/p/idanaes-tv-bord-morkebrun-bejdset-50487857/"
+                   target="_blank">
+                    <img th:src="@{/images/idanäs.avif}" alt="tv-table">
+                </a>
+                <p>Idanäs from IKEA</p>
             </div>
         </div>
     </section>
