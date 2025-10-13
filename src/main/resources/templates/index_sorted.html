@@ -7,11 +7,15 @@
     <link rel="stylesheet" th:href="@{/style.css}">
 </head>
 <body>
+<!-- Hamburger button should be outside the sidebar -->
+<button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
 <header>
     <h1>Furniture ideas</h1>
 </header>
+
+<!-- Sidebar -->
 <nav class="sidebar">
-    <button class="menu-toggle">☰</button>
     <ul>
         <li><a href="#introduction">Introduction</a></li>
         <li><a href="#bookshelves">Bookshelves</a></li>
@@ -34,6 +38,7 @@
     </ul>
 </nav>
 
+<!-- Main content -->
 <main>
     <section id="introduction">
         <h2>Introduction</h2>
@@ -2086,6 +2091,7 @@
     </section>
 
 </main>
+
 <script>
     document.addEventListener('DOMContentLoaded', () => {
         // SIDEBAR TOGGLE
@@ -2143,6 +2149,5 @@
         });
     });
 </script>
-
 </body>
 </html>
